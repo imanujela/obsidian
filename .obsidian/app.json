@@ -1,1 +1,7 @@
-{}
+{
+  "userIgnoreFilters": [
+    ".obsidian/"
+  ],
+  "tabSize": 3,
+  "vimMode": false
+}

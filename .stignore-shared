@@ -1,0 +1,7 @@
+(?d).obsidian*/workspace.json
+(?d).obsidian*/workspace-mobile.json
+(?d).obsidian*/cache
+(?d).trash
+.git
+(?d)Thumbs.db
+(?d)desktop.ini
