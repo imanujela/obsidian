@@ -9,3 +9,11 @@ desktop.ini
 .obsidian*/workspace-mobile.json
 .obsidian*/cache/
 .obsidian*/graph.json
+*.key
+*.secret
+SECRETS*
+api-keys*
+.env
+.grok*
+xai*
+
